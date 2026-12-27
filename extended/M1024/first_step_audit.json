@@ -1,0 +1,8 @@
+{
+  "n": 55000,
+  "zero_rows": 0,
+  "duplicate_extra_rows": 0,
+  "sufficient_input_condition": true,
+  "first_step_mismatches": 0,
+  "paired_init_forward_equal": true
+}

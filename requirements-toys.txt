@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy==1.17.0
+threadpoolctl==3.6.0
+ipython==9.19.1

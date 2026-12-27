@@ -1,0 +1,75 @@
+{
+  "config": {
+    "mode": "wide",
+    "data_dir": "./mnist_data",
+    "out_dir": "./rsfm_mnist_runs",
+    "val_pool": 5000,
+    "device": "auto",
+    "cpu_threads": 4,
+    "split_seed": 2026,
+    "encode_seed": 2027,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "seed_start": 11,
+    "seed_stride": 11,
+    "taps": [
+      1,
+      6,
+      9,
+      12
+    ],
+    "dt": 1.0,
+    "w_std": 0.3,
+    "tau_syn": [
+      2.0,
+      10.0
+    ],
+    "tau_mem": [
+      10.0,
+      30.0
+    ],
+    "threshold": [
+      0.5,
+      1.5
+    ],
+    "refractory_steps": 1,
+    "filter_alpha": 0.9,
+    "ridge_alpha": 1.0,
+    "ridge_dtype": "float32",
+    "elm_match": "features",
+    "sg_lr": 0.003,
+    "sg_beta": 5.0,
+    "target_acc": 0.9,
+    "infer_repeats": 3,
+    "infer_batches": 4,
+    "n_train": 55000,
+    "n_val": 5000,
+    "n_test": 10000,
+    "M": 1024,
+    "steps": 12,
+    "n_taps": 4,
+    "epochs": 5,
+    "n_runs": 3,
+    "batch": 128,
+    "run_test": true
+  },
+  "environment": {
+    "device": "cpu",
+    "hardware": "x86_64",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "torch": "2.7.1+cpu",
+    "torchvision": "0.22.1+cpu",
+    "numpy": "2.3.5",
+    "cuda": null,
+    "torch_threads": 4
+  },
+  "steps": 12,
+  "K": 4,
+  "snn_features": 4096,
+  "elm_features": 4096,
+  "ridge_memory_floor_gib": 0.9642333984375
+}

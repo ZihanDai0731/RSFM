@@ -1,0 +1,93 @@
+{
+  "config": {
+    "mode": "wide",
+    "data_dir": "./mnist_data",
+    "out_dir": "./rsfm_mnist_runs",
+    "val_pool": 5000,
+    "device": "auto",
+    "cpu_threads": 4,
+    "split_seed": 2026,
+    "encode_seed": 2027,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "seed_start": 11,
+    "seed_stride": 11,
+    "taps": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12
+    ],
+    "dt": 1.0,
+    "w_std": 0.3,
+    "tau_syn": [
+      2.0,
+      10.0
+    ],
+    "tau_mem": [
+      10.0,
+      30.0
+    ],
+    "threshold": [
+      0.5,
+      1.5
+    ],
+    "refractory_steps": 1,
+    "filter_alpha": 0.9,
+    "ridge_alpha": 1.0,
+    "ridge_dtype": "float32",
+    "elm_match": "features",
+    "sg_lr": 0.003,
+    "sg_beta": 5.0,
+    "target_acc": 0.9,
+    "infer_repeats": 3,
+    "infer_batches": 4,
+    "n_train": 55000,
+    "n_val": 5000,
+    "n_test": 10000,
+    "M": 3000,
+    "steps": 12,
+    "n_taps": 10,
+    "epochs": 5,
+    "n_runs": 3,
+    "batch": 128,
+    "run_test": true
+  },
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "device": "CPU",
+  "threads": 4,
+  "rss_definition": "Linux ru_maxrss of fresh process after fit + validation, includes data, libraries and warmup",
+  "precision": "float32 feature Gram, float64 group means/RHS bookkeeping",
+  "solver_block_batches": 12,
+  "D": 30000,
+  "experiment": "M3000_K10",
+  "cpu_model": "Intel Xeon Platinum 8573C",
+  "measurement_sessions": {
+    "first": [
+      "SG-SNN 11",
+      "RSFM 11",
+      "ELM 11",
+      "Pixel 11",
+      "ELM 22",
+      "RSFM 22"
+    ],
+    "resumed": [
+      "RSFM 33",
+      "SG-SNN 22 (restarted from initialization)",
+      "SG-SNN 33",
+      "ELM 33"
+    ]
+  },
+  "comparison_notes": "All completed fits sequential in an isolated process with 4 compute threads. One interrupted SG seed 22 fit is excluded in its entirety. Separate execution sessions use the same CPU model."
+}

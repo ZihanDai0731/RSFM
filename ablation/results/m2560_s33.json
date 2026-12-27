@@ -1,0 +1,25 @@
+{
+  "key": "m2560_s33",
+  "M": 2560,
+  "K": 2,
+  "seed": 33,
+  "schedule": "first",
+  "taps": [
+    1,
+    100
+  ],
+  "active_cols": 2798,
+  "feature_s": 14.237967664000053,
+  "readout_s": 1.2012421730000824,
+  "train_s": 15.439209837000135,
+  "train_peak_rss_mib": 591.421875,
+  "threads": 6,
+  "backend": "C",
+  "train_pct": 96.17,
+  "val_s": 3.671847469999875,
+  "val_correct": 2792,
+  "val_pct": 93.06666666666666,
+  "test_s": 2.507423314000107,
+  "test_correct": 1873,
+  "test_pct": 93.65
+}

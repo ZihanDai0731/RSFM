@@ -1,0 +1,17 @@
+{
+  "M": 1024,
+  "K": 5,
+  "seed": 33,
+  "active_cols": 5120,
+  "taps": [
+    20,
+    40,
+    60,
+    80,
+    100
+  ],
+  "unchanged_blocks_verified": true,
+  "train_pct": 95.75,
+  "val_pct": 92.03333333333333,
+  "test_pct": 93.2
+}

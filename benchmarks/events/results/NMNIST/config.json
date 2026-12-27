@@ -1,0 +1,60 @@
+{
+  "M": 512,
+  "dt": 1.0,
+  "w_std": 0.3,
+  "tau_syn": [
+    2.0,
+    10.0
+  ],
+  "tau_mem": [
+    10.0,
+    30.0
+  ],
+  "threshold": [
+    0.5,
+    1.5
+  ],
+  "refractory_steps": 1,
+  "filter_alpha": 0.9,
+  "ridge_alpha": 1.0,
+  "ridge_dtype": "float32",
+  "sg_lr": 0.003,
+  "sg_beta": 5.0,
+  "epochs": 8,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "taps": [
+    1,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30
+  ],
+  "steps": 30,
+  "threads": 4,
+  "dataset": "NMNIST",
+  "batch": 64,
+  "dim": 578,
+  "classes": 10,
+  "D": 5120,
+  "n_train": 10000,
+  "n_val": 3000,
+  "n_test": 2000,
+  "input_sha256": "408b87ca9eae2a4fb39039eaedd006294512d07e3de975c43dc120ec68f37176",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "device": "cpu",
+  "python": "3.12.16",
+  "nparams": 347146,
+  "train_first_unique": 9999,
+  "train_first_empty": 0
+}

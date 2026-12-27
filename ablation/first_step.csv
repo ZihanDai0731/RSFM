@@ -1,0 +1,4 @@
+seed,varying_neurons,silent_train_images,mean_spikes,median_spikes,spike_pct
+11,485,2050,3.9791,3.0,0.077716796875
+22,475,1826,3.7713,3.0,0.073658203125
+33,476,1950,3.5179,3.0,0.068708984375

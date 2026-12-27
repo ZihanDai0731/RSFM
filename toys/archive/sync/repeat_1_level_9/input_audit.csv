@@ -1,0 +1,4 @@
+split,n,zero_first,unique_first,A1
+train,400,368,2,False
+val,400,359,4,False
+test,2000,1795,4,False

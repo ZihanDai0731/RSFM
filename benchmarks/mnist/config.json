@@ -1,0 +1,91 @@
+{
+  "config": {
+    "mode": "full_val",
+    "data_dir": "./mnist_data",
+    "out_dir": "./mnist_benchmark_runs",
+    "device": "auto",
+    "cpu_threads": 4,
+    "split_seed": 2026,
+    "encode_seed": 2027,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "seed_start": 11,
+    "seed_stride": 11,
+    "taps": [
+      1,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200
+    ],
+    "dt": 1.0,
+    "w_std": 0.3,
+    "tau_syn": [
+      2.0,
+      10.0
+    ],
+    "tau_mem": [
+      10.0,
+      30.0
+    ],
+    "threshold": [
+      0.5,
+      1.5
+    ],
+    "refractory_steps": 1,
+    "filter_alpha": 0.9,
+    "ridge_alpha": 1.0,
+    "ridge_dtype": "float32",
+    "elm_match": "hidden",
+    "sg_lr": 0.003,
+    "sg_beta": 5.0,
+    "target_acc": 0.9,
+    "infer_repeats": 3,
+    "infer_batches": 8,
+    "n_train": 10000,
+    "n_val": 3000,
+    "n_test": 2000,
+    "val_pool": 5000,
+    "M": 5000,
+    "steps": 200,
+    "n_taps": 20,
+    "epochs": 8,
+    "n_runs": 3,
+    "batch": 64,
+    "run_test": true
+  },
+  "environment": {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 4060 Ti",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.9.25",
+    "torch": "2.8.0+cu126",
+    "torchvision": "0.23.0+cu126",
+    "numpy": "2.0.2",
+    "cuda": "12.6",
+    "torch_threads": 4
+  },
+  "steps": 200,
+  "K": 20,
+  "snn_features": 100000,
+  "elm_features": 5000,
+  "ridge_memory_floor_gib": 4.470348358154297
+}

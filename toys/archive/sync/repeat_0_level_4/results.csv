@@ -1,0 +1,9 @@
+repeat,level,method,setting,lam,validation,accuracy,max_contrast
+0,4,linear,0.0,400.0,0.5,0.5,
+0,4,count,0.0,400.0,0.5,0.5,
+0,4,linear_filter,0.0,400.0,0.5,0.5,
+0,4,ELM,2.0,0.04,0.82,0.831,
+0,4,ELM_fixed,0.0,4.0,0.5975,0.6035,
+0,4,RanSNN,2.0,0.0004,0.9825,0.9835,
+0,4,RanSNN_fixed,0.0,0.04,0.9575,0.9685,
+0,4,coincidence_rule,,,,1.0,

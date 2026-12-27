@@ -1,0 +1,28 @@
+{
+  "key": "m1024_s33",
+  "M": 1024,
+  "K": 5,
+  "seed": 33,
+  "schedule": "first",
+  "taps": [
+    1,
+    40,
+    60,
+    80,
+    100
+  ],
+  "active_cols": 4190,
+  "feature_s": 5.207676539999966,
+  "readout_s": 1.649488834000067,
+  "train_s": 6.857165374000033,
+  "train_peak_rss_mib": 582.125,
+  "threads": 6,
+  "backend": "C",
+  "train_pct": 95.39,
+  "val_s": 1.8100261100000807,
+  "val_correct": 2757,
+  "val_pct": 91.9,
+  "test_s": 1.0958286879999832,
+  "test_correct": 1859,
+  "test_pct": 92.95
+}

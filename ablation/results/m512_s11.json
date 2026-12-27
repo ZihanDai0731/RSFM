@@ -1,0 +1,33 @@
+{
+  "key": "m512_s11",
+  "M": 512,
+  "K": 10,
+  "seed": 11,
+  "schedule": "first",
+  "taps": [
+    1,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100
+  ],
+  "active_cols": 4656,
+  "feature_s": 2.4714815199999975,
+  "readout_s": 1.2903581900000063,
+  "train_s": 3.761839710000004,
+  "train_peak_rss_mib": 579.31640625,
+  "threads": 6,
+  "backend": "C",
+  "train_pct": 93.47,
+  "val_s": 0.8055433459999222,
+  "val_correct": 2700,
+  "val_pct": 90.0,
+  "test_s": 0.5299197010001535,
+  "test_correct": 1815,
+  "test_pct": 90.75
+}

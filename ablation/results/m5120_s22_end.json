@@ -1,0 +1,24 @@
+{
+  "key": "m5120_s22_end",
+  "M": 5120,
+  "K": 1,
+  "seed": 22,
+  "schedule": "end",
+  "taps": [
+    100
+  ],
+  "active_cols": 5120,
+  "feature_s": 30.85658252799999,
+  "readout_s": 1.205930558000091,
+  "train_s": 32.06251308600008,
+  "train_peak_rss_mib": 607.03515625,
+  "threads": 6,
+  "backend": "C",
+  "train_pct": 98.21,
+  "val_s": 7.34972340499985,
+  "val_correct": 2834,
+  "val_pct": 94.46666666666667,
+  "test_s": 4.833026567999923,
+  "test_correct": 1905,
+  "test_pct": 95.25
+}

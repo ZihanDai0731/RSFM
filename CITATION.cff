@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research software if you use the implementation or experiment records."
+type: software
+title: "Random Spiking Feature Maps: Finite-Sample Representation and Efficient Readout Learning"
+authors:
+  - family-names: Dai
+    given-names: Zihan
+  - family-names: Ma
+    given-names: Huanfei
+keywords:
+  - spiking neural networks
+  - random features
+  - temporal sampling
+  - ridge regression
